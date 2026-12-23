@@ -1,19 +1,23 @@
 {
   "expo": {
-    "name": "LandingCheck",
-    "slug": "landchecking57",
+    "name": "LandingCheck Class",
+    "slug": "landingcheck-class",
+    "scheme": "landingcheckclass",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "landchecking57",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
       "supportsTablet": true,
-      "bundleIdentifier": "com.floranan.landchecking57"
+      "appleTeamId": "JDJVNC4HW5",
+      "bundleIdentifier": "com.floranan.landingcheckclass",
+      "infoPlist": {
+        "NSCameraUsageDescription": "LandingCheck Class uses the camera to display pose landmarks during movement practice."
+      }
     },
     "android": {
-      "package": "com.floranan.landchecking57",
+      "package": "com.floranan.landingcheckclass",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +47,14 @@
           "ios": {
             "enableSceneSupport": true
           }
+        }
+      ],
+      [
+        "react-native-mediapipe-posedetection",
+        {
+          "assetsPaths": [
+            "./assets/models/"
+          ]
         }
       ]
     ],
